@@ -1,0 +1,24 @@
+{
+  "name": "kakeawase-idea-mcp",
+  "version": "1.0.0",
+  "description": "AIエージェント・LLM向けステートレス（DB不要）ランダム単語アイデアメーカー MCP サーバー & JSON REST API",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "kakeawase-mcp": "./src/stdio.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "stdio": "node src/stdio.js",
+    "dev": "node --watch src/server.js",
+    "test": "node test/mcp-and-api.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "express": "^5.1.0",
+    "zod": "^3.24.2"
+  }
+}
